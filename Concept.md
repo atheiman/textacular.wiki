@@ -1,4 +1,4 @@
-So the basic idea is an app lives on a server (either node or python). The server facilitates communication between the mobile app and the browser.
+An app lives on a server (either node or python). The server facilitates communication between the mobile app and the browser.
 
 1.  A user connects in the browser and signs in with google
 
