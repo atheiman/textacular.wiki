@@ -1,2 +1,3 @@
 Welcome to the ultratext wiki!
-asDasd
+
+Checkout the pages on the right :point_right: point_right: point_right: 
