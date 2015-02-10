@@ -1,4 +1,4 @@
-```JSON
+```
 message = {
     "content": "ayy wassup baby",                # string, <= 160 chars
     "phoneTo": 9133859034,                       # number, 10 digits
