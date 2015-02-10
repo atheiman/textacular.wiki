@@ -1,1 +1,1 @@
-The server uses [`socket.io`](http://socket.io/), a Node framework for web sockets.
+The server uses the [`socket.io` server](http://socket.io/docs/server-api/) to facilitate communication between the Android app and the web app.
