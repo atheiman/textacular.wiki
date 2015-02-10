@@ -1,4 +1,4 @@
-```JSON
+```
 message = {
     "content": "ayy wassup baby",
     "phoneTo": 9133859034,
