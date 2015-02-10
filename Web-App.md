@@ -1,0 +1,1 @@
+The web app uses the [socket.io client](http://socket.io/docs/client-api/) to communicate with the server.
