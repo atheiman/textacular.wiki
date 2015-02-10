@@ -1,0 +1,1 @@
+The Android app uses [Socket.IO-Client for Java](https://github.com/Gottox/socket.io-java-client) to communicate with the server.
