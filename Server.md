@@ -1,0 +1,1 @@
+The server uses [`socket.io`](http://socket.io/), a Node framework for web sockets.
